@@ -14,7 +14,7 @@
           <!-- DESKTOP INTRO -->
           <div class="desktop-intro">
             <p class="lead">
-              Computer Science (Multimedia Computing) graduate with hands-on
+              Computer Science (Multimedia Computing) graduate (November 2026) with hands-on
               experience in frontend development, responsive web design and
               website deployment. I enjoy building clean, practical interfaces
               that are easy to use and work well across devices.
@@ -31,7 +31,7 @@
 
           <!-- MOBILE INTRO -->
           <p class="mobile-intro">
-            Computer Science graduate with hands-on experience in frontend development,
+            Computer Science graduate (November 2026) with hands-on experience in frontend development,
             responsive web design and website deployment. I enjoy building clean,
             practical interfaces that are easy to use and work well across devices.
           </p>
@@ -48,7 +48,7 @@
 
         <div class="stat-item">
           <span class="stat-number">2</span>
-          <span class="stat-label">Placements</span>
+          <span class="stat-label">Industry Experiences</span>
         </div>
 
         <div class="stat-item">

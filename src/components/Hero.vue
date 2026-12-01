@@ -53,7 +53,7 @@
           </a>
 
           <a
-            href="/Nurul_Lidiya_Resume.pdf"
+            href="/Nurul_Lidiya_Aminul_Mahzan_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             class="btn btn-secondary"
@@ -165,7 +165,7 @@
         <div class="image-frame">
 
           <img
-            src="/gambar.png"
+            src="/Lidiya.jpeg"
             alt="Nurul Lidiya"
             class="profile-image"
           />
