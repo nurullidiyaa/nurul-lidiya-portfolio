@@ -4,7 +4,7 @@
       <h2 class="section-title">My Projects</h2>
 
       <p class="section-subtitle">
-        A selection of commercial internship projects and personal technical work showcasing real-world application.
+        A selection of web development, personal and academic projects showcasing my technical skills and practical experience.
       </p>
 
       <div class="projects-grid">
@@ -109,7 +109,27 @@ const projects = [
       internal: 'https://github.com/nurullidiyaa/nurul-lidiya-portfolio',
       internalLabel: 'GitHub'
     }
+  },
+
+{
+  id: 4,
+  title: 'Kebun Lestari – 2D Educational Game',
+  role: 'Academic Project',
+  techStack: [
+    'Construct 3',
+    'Game Development',
+    'Functional Testing',
+    'User Testing'
+  ],
+  description: 'Developed a 2D educational gardening game for children aged 7–9 using Construct 3. Conducted functional and user testing, fixed gameplay issues, and evaluated player engagement using GEQ (3.50/5.00).',
+  image: '/kebun.png',
+  links: {
+  external: 'https://drive.google.com/file/d/1rlslpRjFZV7szTYdulMH5b_Zglq0Ltqr/view?usp=sharing',
+  externalLabel: 'Gameplay Demo',
+  internal: 'https://drive.google.com/file/d/1EzwL5Zd1JIYoNo6Im8KiRGeHV6zZlR1j/view?usp=sharing',
+  internalLabel: 'Project Overview'
   }
+},
 ]
 </script>
 
